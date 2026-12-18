@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Mouse Steering (Experimental)</string>
+    <string name="accessibility_description">Allows the experimental steering overlay to send swipe gestures.</string>
+</resources>
